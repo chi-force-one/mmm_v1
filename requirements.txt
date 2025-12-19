@@ -1,0 +1,19 @@
+# MMM Educational Streamlit App - Requirements
+# =============================================
+
+# Core framework
+streamlit>=1.28.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.18.0
+
+# Bayesian modeling (for actual model implementation)
+pymc>=5.10.0
+arviz>=0.17.0
+
+# Optional: for enhanced features
+scipy>=1.11.0
